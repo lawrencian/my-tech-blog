@@ -1,6 +1,10 @@
 # 👋 my-tech-blog
 My blog where I talk about Tech and AI
 
+https://lawrencia-blog.netlify.app/
+
+
+
 ## License
 
 Copyright (c) 2026 Lawrencia Njume. All rights reserved.
